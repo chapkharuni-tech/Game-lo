@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1f1914" />
+      <stop offset="100%" stop-color="#090807" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d285" />
+      <stop offset="50%" stop-color="#b8893c" />
+      <stop offset="100%" stop-color="#6e4c1d" />
+    </linearGradient>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6b35" />
+      <stop offset="100%" stop-color="#8b1e1e" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="186" fill="none" stroke="url(#gold)" stroke-width="14" />
+  <circle cx="256" cy="256" r="162" fill="#120f0c" stroke="#4a3820" stroke-width="4" />
+  <!-- Crown spikes -->
+  <path d="M256 44 L270 74 L242 74 Z M256 468 L270 438 L242 438 Z M44 256 L74 242 L74 270 Z M468 256 L438 242 L438 270 Z" fill="url(#gold)" />
+  <!-- Chaos trinity skull stylized emblem -->
+  <circle cx="256" cy="186" r="46" fill="#231c15" stroke="url(#gold)" stroke-width="6" />
+  <circle cx="240" cy="182" r="9" fill="url(#ember)" />
+  <circle cx="272" cy="182" r="9" fill="url(#ember)" />
+  <path d="M242 208 L270 208" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" />
+
+  <circle cx="188" cy="296" r="42" fill="#231c15" stroke="url(#gold)" stroke-width="6" />
+  <circle cx="174" cy="292" r="8" fill="url(#ember)" />
+  <circle cx="202" cy="292" r="8" fill="url(#ember)" />
+
+  <circle cx="324" cy="296" r="42" fill="#231c15" stroke="url(#gold)" stroke-width="6" />
+  <circle cx="310" cy="292" r="8" fill="url(#ember)" />
+  <circle cx="338" cy="292" r="8" fill="url(#ember)" />
+
+  <circle cx="256" cy="256" r="18" fill="url(#ember)" stroke="url(#gold)" stroke-width="4" />
+</svg>
